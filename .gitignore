@@ -1,0 +1,12 @@
+START_HERE.md
+LEARN.md
+INTERVIEW.md
+EMAIL_LINE.md
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user
+*.aux.xml
+*.gpkg-wal
+*.gpkg-shm
+*.qgz~

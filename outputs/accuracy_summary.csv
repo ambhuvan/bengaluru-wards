@@ -1,0 +1,5 @@
+"method","median_ape","mean_ape","wards_within_10pct","wards_over_50pct","correlation","total_estimate","percent_of_census_kept"
+"area",24.547,29.551,83,58,0.396,8443675,100
+"built_up",19.194,23.502,97,23,0.49,8443675,100
+"same_average_everywhere",13.045,15.076,134,17,NA,8443675,NA
+"corporation_average",12.26,11.626,150,0,0.62,8402887,NA

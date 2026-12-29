@@ -1,0 +1,370 @@
+"new_id","corporation","ward_no","ward_name","pop_official","area_km2","density_per_km2","built_pct","tree_pct"
+"Central-001","Central",1,"Ramaswamy Palya",26124,0.6996,37343,76.72,21.16
+"Central-002","Central",2,"Jayamahal",25834,1.4232,18153,68.73,30.59
+"Central-003","Central",3,"Vasanth Nagar",28272,1.9458,14530,77.57,21.52
+"Central-004","Central",4,"Sampangirama Nagar",27874,4.6763,5961,50.71,44.59
+"Central-005","Central",5,"Shivajinagar",25484,1.1628,21916,84.71,15.18
+"Central-006","Central",6,"Bharathi Nagar",24220,0.3363,72013,97.84,2.16
+"Central-007","Central",7,"K Kamaraj Ward",23193,1.9848,11685,49.12,29.63
+"Central-008","Central",8,"Halasuru",24019,0.5141,46724,89.77,8.19
+"Central-009","Central",9,"Hoysala Nagara Central",27798,1.9714,14100,52.74,42.07
+"Central-010","Central",10,"Cox Town",21026,1.244,16902,48.94,35.81
+"Central-011","Central",11,"Old Baiyappanahalli",18858,0.5486,34377,65.36,22.28
+"Central-012","Central",12,"Kasturi Nagar",19331,3.508,5511,45.42,40.11
+"Central-013","Central",13,"Krishnaiahnapalya",19302,1.1873,16257,81.39,13.73
+"Central-014","Central",14,"Nagavarapalya",24875,1.9624,12676,52.65,44.61
+"Central-015","Central",15,"Indiranagar",19324,2.9832,6478,51.13,36.19
+"Central-016","Central",16,"New Thippasandra",27969,1.9802,14124,69.05,27.11
+"Central-017","Central",17,"Kaggadasapura",20794,1.1533,18029,69.68,23.7
+"Central-018","Central",18,"G.M Palya",20579,0.8383,24549,82.93,15.68
+"Central-019","Central",19,"Jeevan Bhimanagar",27299,1.4047,19434,68.03,28.99
+"Central-020","Central",20,"Kodihalli",24057,1.2955,18570,84.99,14.21
+"Central-021","Central",21,"Konena Agrahara",26714,1.4797,18054,60.11,14.95
+"Central-022","Central",22,"Domluru",19982,1.1559,17288,86.14,12.44
+"Central-023","Central",23,"Jogpalya",25803,1.0888,23699,87.79,10.86
+"Central-024","Central",24,"Agaram",28081,11.0432,2543,22.09,47.29
+"Central-025","Central",25,"Ashokanagar",21804,3.926,5554,72.5,23.55
+"Central-026","Central",26,"Vannarpet",22858,0.5199,43966,88,11.25
+"Central-027","Central",27,"Ambedkarnagar",27816,0.3915,71042,87.45,9.89
+"Central-028","Central",28,"Neelasandra",24853,0.2647,93901,95.65,3.34
+"Central-029","Central",29,"Austin Town",19730,0.4238,46551,83.65,15.39
+"Central-030","Central",30,"Vinayakanagar",21367,1.2783,16715,41.27,47.16
+"Central-031","Central",31,"Shanthinagar",24474,1.5379,15914,73.31,24.16
+"Central-032","Central",32,"SilverJubilee Park Ward",18858,0.6265,30102,97.16,2.82
+"Central-033","Central",33,"Dharmaraya Swamy Temple Ward",18905,0.7614,24828,86.98,12.85
+"Central-034","Central",34,"D.V Gundappa Ward",20279,0.7115,28500,95.88,3.71
+"Central-035","Central",35,"Hombegowda Nagara",18866,0.9618,19615,82.19,17.06
+"Central-036","Central",36,"Someshwara Nagara",18863,0.6155,30648,83.8,14.56
+"Central-037","Central",37,"BHEL Ward",19336,1.0588,18262,60.63,34.17
+"Central-038","Central",38,"Kanakanapalya",20054,0.9701,20673,64.44,32.18
+"Central-039","Central",39,"Venkat Reddy Nagara",18888,0.2023,93349,96.1,3.85
+"Central-040","Central",40,"Ashoka Pillar",18989,1.5471,12274,40.07,46.9
+"Central-041","Central",41,"V.V Puram",19813,1.0779,18381,90,9.66
+"Central-042","Central",42,"Sunkenahalli",21179,1.5678,13509,80.59,17.84
+"Central-043","Central",43,"Devaraj Urs Ward",19525,0.5331,36628,84.05,15.09
+"Central-044","Central",44,"Chamarajpet",25619,0.8872,28876,86.92,11.97
+"Central-045","Central",45,"K.R Market",22413,0.735,30493,91.47,7.93
+"Central-046","Central",46,"Cheluvadi Palya",21019,0.216,97292,90.57,9.21
+"Central-047","Central",47,"IPD Salappa Ward",20622,0.4933,41805,67.76,26.03
+"Central-048","Central",48,"Azad Nagar",20270,0.4065,49860,84.04,15.91
+"Central-049","Central",49,"Kasturbha Nagar",24488,0.3705,66088,91.08,8.04
+"Central-050","Central",50,"JJR Nagara",27850,0.5325,52302,83,16.04
+"Central-051","Central",51,"Old Guddadahalli",25228,0.2116,119211,99.49,0.51
+"Central-052","Central",52,"Padarayanapura",25833,0.2321,111287,99.85,0.02
+"Central-053","Central",53,"Rayapuram",23438,0.2098,111715,98.62,1.36
+"Central-054","Central",54,"Binnypete",25018,0.4771,52436,90.63,6.44
+"Central-055","Central",55,"Bhuvaneshwari Nagar",19936,0.2367,84217,98.59,1.24
+"Central-056","Central",56,"Gopalpura",26986,1.2708,21236,69.49,27.46
+"Central-057","Central",57,"Cottonpete",27147,0.9556,28408,83.84,8.93
+"Central-058","Central",58,"Chickpete",27619,0.6146,44940,98.38,1.44
+"Central-059","Central",59,"Nehru Nagar",25780,1.8004,14319,83.32,15.01
+"Central-060","Central",60,"Seshadripuram",19052,0.3834,49691,95.69,4.08
+"Central-061","Central",61,"Dattatreya Ward",19627,0.4983,39384,89,10.47
+"Central-062","Central",62,"Swatantra Palya Ward",28137,0.3586,78468,91.42,6.74
+"Central-063","Central",63,"Okalipuram",27815,0.4245,65531,88.71,10.23
+"East-001","East",1,"K Narayanapura",15003,4.7689,3146,59.93,15.72
+"East-002","East",2,"Horamavu",14756,7.8244,1886,47.59,18.3
+"East-003","East",3,"Chellakere",17010,1.6738,10162,81.9,11.42
+"East-004","East",4,"Babusab Palya",19361,1.8347,10552,88.92,6.94
+"East-005","East",5,"Hoysala Nagara East",18244,1.6146,11300,83.78,11.79
+"East-006","East",6,"Kalkere",17359,3.8427,4517,62.15,5.43
+"East-007","East",7,"K Chennasandra",14572,2.1215,6869,79.1,5.03
+"East-008","East",8,"Anandapura",18898,2.2128,8540,51.54,34.28
+"East-009","East",9,"Bhattarahalli",14911,2.5659,5811,66.42,13.34
+"East-010","East",10,"Basavanapura",16224,3.9408,4117,63.96,8.74
+"East-011","East",11,"Krishnanagar",16000,1.2298,13010,82.54,6.18
+"East-012","East",12,"Devasandra",14990,1.2884,11635,84.73,6.9
+"East-013","East",13,"Rajarajeshwari Temple ward",17539,1.3574,12921,46.05,45.32
+"East-014","East",14,"K.R Pura",14930,0.887,16832,66.56,31.14
+"East-015","East",15,"Ramamurthy Nagara",17257,0.8023,21509,82.08,11.44
+"East-016","East",16,"Kotthur",14653,1.2354,11861,60.49,35.59
+"East-017","East",17,"Vijinapura",15133,0.3272,46253,96.13,1.01
+"East-018","East",18,"Dooravaninagar",14677,1.2458,11781,74.98,21.46
+"East-019","East",19,"K.S. Nissar Ahmed Ward",15446,0.8374,18445,81.14,8.85
+"East-020","East",20,"A Narayanapura",21640,1.3021,16619,90.27,5.36
+"East-021","East",21,"Uday Nagar",20262,0.7764,26098,92.51,5.31
+"East-022","East",22,"Mahadevapura",17381,2.7084,6417,66.88,19.91
+"East-023","East",23,"Sangama Ward",15835,1.9909,7954,61.66,33.47
+"East-024","East",24,"Vignananagara",14649,1.3274,11036,49.72,25.85
+"East-025","East",25,"L.B Shastri Nagar",14946,0.4205,35541,88.55,7.61
+"East-026","East",26,"Jagadish Nagar",18479,1.4153,13056,56.78,40.19
+"East-027","East",27,"Vibhootipura",16475,4.7159,3494,54.56,12.06
+"East-028","East",28,"Byrathi",13969,5.7429,2432,52.58,17.39
+"East-029","East",29,"Hoodi",20699,4.1902,4940,61.52,12.17
+"East-030","East",30,"Belathur",20869,7.6526,2727,41.11,20.77
+"East-031","East",31,"Kadugodi",18927,4.5106,4196,40.24,22.97
+"East-032","East",32,"Channasandra",14621,2.2738,6430,49.62,20.61
+"East-033","East",33,"S.M Krishna Ward",16262,4.9144,3309,58.32,20.52
+"East-034","East",34,"Kaveri Nagara",20959,2.8828,7270,69.74,16.2
+"East-035","East",35,"Garudachar Palya",20983,1.3108,16008,88.33,7.06
+"East-036","East",36,"Bharath Aikya Ward",19498,3.9361,4954,71.46,15.45
+"East-037","East",37,"Kundalahalli",18217,5.6514,3223,58,14.8
+"East-038","East",38,"Whitefield",20265,4.4516,4552,56.82,23.2
+"East-039","East",39,"Hagaduru",15105,5.7997,2604,31.33,42.09
+"East-040","East",40,"Varthur",20908,9.1542,2284,28.61,10.08
+"East-041","East",41,"Munnenkolalu",20977,2.4842,8444,77.59,4.31
+"East-042","East",42,"Priyadarshini Ward",16847,1.5959,10556,77.2,12.86
+"East-043","East",43,"Dodda Nekkundi",16961,3.6404,4659,68.46,16.33
+"East-044","East",44,"Ashwath Nagar",15851,1.2723,12458,45.61,35.48
+"East-045","East",45,"Marathahalli",17823,0.9997,17829,87.93,4.61
+"East-046","East",46,"Yamalur",17526,7.0554,2484,27.71,31.34
+"East-047","East",47,"Bellanduru",16685,1.9134,8720,74.37,10.76
+"East-048","East",48,"Panathur",14766,8.662,1705,45.74,13.24
+"East-049","East",49,"Shivanasamudra Ward",15012,4.5748,3281,74.22,18.03
+"East-050","East",50,"Gunjur",15085,12.7404,1184,26.39,16.09
+"North-001","North",1,"Raja Kempegowda ward",21561,1.7994,11982,64.67,24.93
+"North-002","North",2,"Aerocity",20655,10.2591,2013,30.34,21.69
+"North-003","North",3,"Chowdeshwari ward",26795,6.4303,4167,34.88,30.05
+"North-004","North",4,"Nyayanga Badavane",20006,2.552,7839,52.44,27.96
+"North-005","North",5,"Yelahanka Satellite Town",29889,2.9072,10281,58.84,34.1
+"North-006","North",6,"Doddabettahalli",29553,5.0848,5812,51.31,19.65
+"North-007","North",7,"Attur",26922,2.5281,10649,73.44,5.32
+"North-008","North",8,"Singapura",24794,2.4435,10147,65.51,16.83
+"North-009","North",9,"Kuvempunagara",25815,5.4818,4709,29.73,58.95
+"North-010","North",10,"Vidyaranyapura",24887,1.748,14238,87.4,10.44
+"North-011","North",11,"Doddabommasandra",25941,4.2095,6163,43.91,45.98
+"North-012","North",12,"Thindlu",24289,7.4084,3279,33.47,34.42
+"North-013","North",13,"Kodigehalli",28244,1.3463,20979,85.07,7.28
+"North-014","North",14,"Rajiv Gandhi Nagar",20148,2.8899,6972,43.41,36.81
+"North-015","North",15,"Byatarayanapura",28870,5.0901,5672,63.29,14.74
+"North-016","North",16,"Amruthahalli",21732,1.316,16513,79.18,12.62
+"North-017","North",17,"Jakkur",28519,7.8076,3653,54.94,13.63
+"North-018","North",18,"Kempapura",28936,5.3125,5447,68.52,17.35
+"North-019","North",19,"Thanisandra",28159,2.728,10322,74.57,3.14
+"North-020","North",20,"Sampigehalli",28461,8.7893,3238,45.42,13.12
+"North-021","North",21,"Kogilu",28728,11.4483,2509,42.06,19.7
+"North-022","North",22,"Nagavara",20153,0.9615,20960,84.6,7.08
+"North-023","North",23,"Hennur",21706,1.93,11247,80.11,5.06
+"North-024","North",24,"HBR Layout",20380,1.7856,11414,80.45,16.57
+"North-025","North",25,"Govindapura",21432,0.5635,38032,88.54,7.47
+"North-026","North",26,"Samadhana Nagar",20684,0.5733,36078,93.57,3.81
+"North-027","North",27,"K.G.Halli",28238,0.3999,70608,98.15,1.8
+"North-028","North",28,"Venkateshpuram",22028,0.3638,60556,94.68,5.05
+"North-029","North",29,"Lingarajpura",26438,0.9248,28589,75.47,13.59
+"North-030","North",30,"Kacharakanahalli",21873,1.4172,15434,94.28,5.52
+"North-031","North",31,"Kalyan Nagar",23746,1.456,16309,87.31,12.38
+"North-032","North",32,"Banaswadi",25077,2.017,12433,90.32,9.13
+"North-033","North",33,"HRBR Layout",24637,0.7419,33208,97.07,2.7
+"North-034","North",34,"Subbayanapalya",22175,0.4792,46278,98.6,1.09
+"North-035","North",35,"Kammanahalli",26646,0.5132,51926,99.06,0.69
+"North-036","North",36,"Maruthi Seva Nagara",24347,1.1993,20302,89.51,9.78
+"North-037","North",37,"Jeevanahalli",28142,1.5273,18426,59.91,28.01
+"North-038","North",38,"Shampura",21846,0.8678,25175,93.76,5.1
+"North-039","North",39,"Kaval Byrasandra",21965,0.7268,30223,78.49,19.37
+"North-040","North",40,"Shakthi Nagar",20035,0.3335,60068,97.32,1.6
+"North-041","North",41,"Periyar Nagar",19963,0.248,80511,99.88,0.04
+"North-042","North",42,"Aruna Asif Ali Ward",29461,0.3536,83307,97.87,2.13
+"North-043","North",43,"Varalakshmi Nagar",26578,1.6789,15830,39.62,47.51
+"North-044","North",44,"Doddanna Nagar",29566,0.4567,64736,75.17,22.24
+"North-045","North",45,"Kushal Nagar",19954,0.2768,72085,99.89,0
+"North-046","North",46,"Sagayapuram",28588,0.6612,43240,78.81,16.98
+"North-047","North",47,"Pulakeshi Nagar",21148,1.2968,16308,75.37,23.46
+"North-048","North",48,"S.K Garden",20102,0.9873,20360,61.39,35.04
+"North-049","North",49,"Jaya Chamarajendra Nagara",25953,0.6648,39040,82.94,16.01
+"North-050","North",50,"Dinnur",27395,0.5089,53832,95.33,4.67
+"North-051","North",51,"Manorayanapalya",23684,0.531,44607,99.59,0.23
+"North-052","North",52,"Vishwanatha Nagenahalli",28859,0.9687,29790,96.92,2.97
+"North-053","North",53,"R.T Nagar",29905,0.6284,47589,94.79,5.16
+"North-054","North",54,"Gangenahalli",24120,1.0773,22390,55.64,42.59
+"North-055","North",55,"Ganganagar",25186,0.7437,33864,95.89,3.25
+"North-056","North",56,"Hebbal",27422,1.0955,25032,83.92,12.71
+"North-057","North",57,"Bhoopasandra",25193,2.6408,9540,53.23,34.75
+"North-058","North",58,"Nagashettyhalli",23289,0.9554,24375,85.89,13.01
+"North-059","North",59,"Geddalahalli",23331,1.4574,16008,79.86,19.96
+"North-060","North",60,"Jalahalli",23400,1.9791,11824,42.67,47.32
+"North-061","North",61,"HMT Ward",29538,4.1739,7077,45.19,47.52
+"North-062","North",62,"Brundavana Nagara",28749,0.6712,42832,96.22,3.59
+"North-063","North",63,"J.P PARK",22172,0.8332,26609,51.93,36.49
+"North-064","North",64,"Yeshwanthpura",20236,0.3502,57791,97.55,2.16
+"North-065","North",65,"Abbigere",21241,4.5836,4634,57.35,15.7
+"North-066","North",66,"Kammagondanahalli",20542,1.3898,14781,78.27,13.91
+"North-067","North",67,"Shettihalli",23313,3.7049,6292,44.21,36.64
+"North-068","North",68,"Mallasandra",26890,1.1895,22606,72.96,11.31
+"North-069","North",69,"Bagalagunte",28685,2.515,11406,79.8,11.58
+"North-070","North",70,"Manjunatha Nagar",27870,1.4905,18698,81.72,10.42
+"North-071","North",71,"Nele Maheshwaramma Temple Ward",27033,0.5902,45800,96.59,2.49
+"North-072","North",72,"Dasarahalli",29082,0.7421,39190,97.18,1.36
+"South-001","South",1,"Padmanabhanagara",23419,0.8971,26105,91.88,6.57
+"South-002","South",2,"Kadirenahalli",19937,0.6531,30529,89.74,9.47
+"South-003","South",3,"Yarab nagar",20832,0.2835,73488,75.73,22.4
+"South-004","South",4,"Banashankari Temple Ward",22549,0.3955,57012,91.63,7.03
+"South-005","South",5,"Kane Muneshwara Ward",22022,1.1333,19431,78.7,20.62
+"South-006","South",6,"Gowdanapalya",24691,0.9103,27123,82.66,13.85
+"South-007","South",7,"Byrasandra",21108,1.1436,18458,77.54,21.52
+"South-008","South",8,"Tilak Nagara",25625,1.0081,25419,81.5,18.34
+"South-009","South",9,"N.A.L Layout",20532,0.3451,59489,93.6,6.28
+"South-010","South",10,"Abdul Kalam Nagar",23124,0.409,56533,90.46,7.32
+"South-011","South",11,"Jayanagar East",22697,0.4583,49519,91.48,7.86
+"South-012","South",12,"Pattabhirama Nagara",22547,1.4964,15068,83.63,16.01
+"South-013","South",13,"Marenahalli South",23458,0.7579,30951,92.27,7.4
+"South-014","South",14,"J.P Nagar",22264,1.2705,17524,88.13,11.5
+"South-015","South",15,"Shakambarinagara",25845,1.7255,14978,79.2,19.41
+"South-016","South",16,"Sarakki",23257,0.6796,34221,92.37,7.56
+"South-017","South",17,"N.S Palya",26701,0.7217,36997,92.82,6.97
+"South-018","South",18,"Viswamanava Kuvempu Ward",25500,1.3897,18349,85.42,13.43
+"South-019","South",19,"New Tavarekere",19251,0.548,35132,90.95,8.01
+"South-020","South",20,"Madiwala",25538,0.6894,37043,96.85,3.02
+"South-021","South",21,"Chikka Adugodi",21468,0.7157,29995,79.88,19.38
+"South-022","South",22,"S.G Palya",21440,1.2407,17281,76.03,21.84
+"South-023","South",23,"Lakkasandra",20932,0.6865,30490,83.32,16.58
+"South-024","South",24,"A Adugodi",21458,1.7377,12349,59.6,33.55
+"South-025","South",25,"National Games Village",19407,0.5143,37737,85.38,12.62
+"South-026","South",26,"Ejipura",22239,0.5078,43792,96.27,3.71
+"South-027","South",27,"Sri Lakshmi Devi Ward",19844,0.7241,27404,94.65,5.21
+"South-028","South",28,"Kormangala East",22885,2.2854,10013,75.28,19.85
+"South-029","South",29,"Kormangala West",27879,2.4448,11403,52.46,40.37
+"South-030","South",30,"Jakkasandra",25594,0.793,32274,89.08,9.88
+"South-031","South",31,"Kasavanahalli",21288,7.6855,2770,57.21,23.31
+"South-032","South",32,"Kudlu",16661,3.3557,4965,60.26,15.19
+"South-033","South",33,"Naganathapura",18599,3.3537,5546,60.38,17.63
+"South-034","South",34,"Chikkathoguru",18868,5.7854,3261,43.4,18.5
+"South-035","South",35,"Vishwapriya Nagara",19281,2.3303,8274,60.84,8.71
+"South-036","South",36,"Beguru",18605,2.8906,6436,56.11,10.81
+"South-037","South",37,"Yelenahalli",18609,5.0388,3693,54.05,23.52
+"South-038","South",38,"Doddakammanahalli",19891,4.8837,4073,42.15,36.03
+"South-039","South",39,"Gottigere",21839,2.0589,10607,68.38,13.95
+"South-040","South",40,"Anjanapura",23865,12.1649,1962,36.33,18.06
+"South-041","South",41,"Kothanur",23161,3.4509,6712,65.26,17.41
+"South-042","South",42,"RBI Layout",22569,2.0179,11184,84.29,12.86
+"South-043","South",43,"Bheereshwara Nagar",26950,0.833,32352,88.1,2.61
+"South-044","South",44,"Harinagar",21893,1.7727,12350,73.47,14.28
+"South-045","South",45,"Konanakunte",20525,1.6458,12471,69.35,16.05
+"South-046","South",46,"Yelachenahalli",23953,0.9223,25971,89.13,8.23
+"South-047","South",47,"Chandranagara",22054,0.6135,35948,93.33,5.56
+"South-048","South",48,"Vasanthapura",22830,1.5791,14457,82.86,9.38
+"South-049","South",49,"Uttarahalli",25302,2.1534,11750,66.86,13.04
+"South-050","South",50,"Sarvabhouma Nagar",25256,1.017,24835,93.15,5.02
+"South-051","South",51,"Subramanyapura",27304,7.7059,3543,49.23,23.72
+"South-052","South",52,"Talagattapura",23797,18.0663,1317,28.5,23.65
+"South-053","South",53,"Jaraganahalli",22646,0.86,26334,68.41,4.02
+"South-054","South",54,"Kengal Hanumanthaiah South",25484,0.835,30518,93.9,5.6
+"South-055","South",55,"Puttenahalli",21484,1.0372,20713,88.09,8.9
+"South-056","South",56,"Doresanipalya",23059,2.5182,9157,61.08,35.69
+"South-057","South",57,"Hulimavu",19598,1.3327,14705,78.3,16.26
+"South-058","South",58,"Arakere",18995,1.2626,15044,83.55,11.19
+"South-059","South",59,"Vijaya Bank Layout",27787,4.2343,6562,60.3,22.23
+"South-060","South",60,"Bilekahalli",25208,2.4786,10170,53.51,14.98
+"South-061","South",61,"Kodi Chikkanahalli",27784,1.1283,24624,86.24,9.99
+"South-062","South",62,"Devarachikkanahalli",24847,1.1897,20884,94.07,3.74
+"South-063","South",63,"Bommanahalli",26792,0.885,30274,98.8,1.03
+"South-064","South",64,"Hongasandra",27790,0.4989,55698,97.42,2.14
+"South-065","South",65,"Garvebavi Palya",22967,1.2708,18073,95.08,3.29
+"South-066","South",66,"Singasandra",19089,1.8619,10253,71.97,14.42
+"South-067","South",67,"Bandepalya",19744,1.7643,11191,88.43,7.64
+"South-068","South",68,"Mangammana Palya",23783,0.5916,40199,93.91,2.83
+"South-069","South",69,"Hosapalya",18834,1.3164,14307,80.01,7.53
+"South-070","South",70,"Iblur",27146,2.7979,9702,50.39,31.17
+"South-071","South",71,"Agara",18836,1.8577,10140,87.01,8.89
+"South-072","South",72,"HSR Layout",18787,2.6675,7043,75.88,14.28
+"West-001","West",1,"Nagasandra",24974,1.9112,13067,72.76,16.87
+"West-002","West",2,"Chokkasandra",27117,1.0898,24882,79.58,12.03
+"West-003","West",3,"Nelagadaranahalli",22738,2.1677,10490,69.58,13.67
+"West-004","West",4,"Parvathi Nagar",20312,1.4641,13873,94.21,5.46
+"West-005","West",5,"Rajeshwarinagar",25418,0.4708,53985,95.64,4.1
+"West-006","West",6,"Shivapura",26408,2.6824,9845,84.63,11.06
+"West-007","West",7,"Rajagopala Nagara",24944,1.0014,24910,85.24,3.22
+"West-008","West",8,"Hegganahalli",28416,0.8809,32258,91.65,4.02
+"West-009","West",9,"Srigandhanagar",22361,0.7518,29745,93.59,3.32
+"West-010","West",10,"Sunkadakatte",23123,0.7699,30032,97.85,1.32
+"West-011","West",11,"Dodda Bidarakallu",25777,4.2406,6079,63.93,15.81
+"West-012","West",12,"Andrahalli",27694,5.5831,4960,55.41,10.51
+"West-013","West",13,"Nada prabhu Kempegowda Nagara",27225,4.2108,6465,80.17,7.79
+"West-014","West",14,"Herohalli",28413,1.4963,18989,81.07,6.83
+"West-015","West",15,"Byadarahalli",22784,4.1579,5480,62.91,15.62
+"West-016","West",16,"Ullal",22549,5.5843,4038,55.8,13.24
+"West-017","West",17,"Nagadevanahalli",23269,2.4833,9370,82.14,11.32
+"West-018","West",18,"Kengal Hanumanthaiah West",21223,2.3269,9121,70.57,10.75
+"West-019","West",19,"Shivanapalya",21903,1.683,13014,77.08,18.69
+"West-020","West",20,"Kengeri Kote ward",19339,15.2291,1270,27.97,26.37
+"West-021","West",21,"Kengeri",21835,6.1001,3579,59,27.13
+"West-022","West",22,"Bangarappa Nagara",28414,6.7598,4203,58.8,21.09
+"West-023","West",23,"Rajarajeshwari Nagara",26050,4.1299,6308,69.52,25.01
+"West-024","West",24,"Jnana Bharathi Ward",20533,6.6166,3103,40.35,41.78
+"West-025","West",25,"Vinayaka Layout",20170,2.5752,7832,81.37,12.98
+"West-026","West",26,"Mallathahalli",21575,2.6192,8237,89.74,6.8
+"West-027","West",27,"Srigandada Kaval",25652,2.2429,11437,63.9,8.3
+"West-028","West",28,"Kottegepalya",22872,2.3959,9546,63.64,28.93
+"West-029","West",29,"Chowdeshwari Nagar",24455,1.1748,20816,82.77,3.82
+"West-030","West",30,"Kempegowda Layout",20026,0.6339,31591,98.64,0.51
+"West-031","West",31,"Freedom Fighter Ward",18985,0.4977,38142,98.89,1.03
+"West-032","West",32,"Laggere",20508,0.5112,40119,94.79,3.39
+"West-033","West",33,"Lakshmi Devi Nagar",24599,0.5242,46931,91.93,4.9
+"West-034","West",34,"Peenya",26003,3.9991,6502,75.94,19.49
+"West-035","West",35,"Goraguntepalya",21462,2.1143,10151,71.17,25.35
+"West-036","West",36,"Nalwadi Krishnaraja Wadiyar Ward",28281,1.7868,15827,86.33,12
+"West-037","West",37,"Dr. Puneeth Rajkumar Ward",25126,0.5598,44887,85.82,13.88
+"West-038","West",38,"Nandini Layout",19639,0.371,52939,93.82,5.05
+"West-039","West",39,"Jai Maruthi Nagar",27166,0.9091,29883,80.73,17.29
+"West-040","West",40,"Mahalakshmipuram",28125,0.5222,53854,96.62,3.21
+"West-041","West",41,"Nagapura",26591,0.9685,27456,91.3,8.58
+"West-042","West",42,"Raja Mayura Varma Ward",27523,0.4789,57474,99.28,0.59
+"West-043","West",43,"Kethamaranahalli",28154,1.4369,19594,87.7,11.9
+"West-044","West",44,"Shankar Mutt",28358,0.4991,56817,95.43,4.28
+"West-045","West",45,"Shakthi Ganapathi Nagara",20838,0.3934,52969,95.66,4.24
+"West-046","West",46,"Kamalanagara",28196,0.4557,61876,95.92,2.8
+"West-047","West",47,"Vrishabhavathi Nagar",28346,0.5904,48008,97.83,1.54
+"West-048","West",48,"Mathikere",26058,0.6724,38756,90.84,6.51
+"West-049","West",49,"Aramane Nagara",26145,0.8752,29873,92.9,6.01
+"West-050","West",50,"Sadashiva Nagara",19596,4.9699,3943,34.73,59.99
+"West-051","West",51,"Rajamahal",24705,2.4373,10136,35.88,41.67
+"West-052","West",52,"Kodandarampura",18962,0.501,37851,89.97,9.8
+"West-053","West",53,"Malleshwaram",21827,2.1391,10204,68.35,29.33
+"West-054","West",54,"Subedarpalya",24829,0.5281,47019,91.56,7.83
+"West-055","West",55,"Subramanyanagara",27312,0.8296,32924,90.24,8.3
+"West-056","West",56,"Gayathri Nagara",26978,0.4383,61552,98.48,1.52
+"West-057","West",57,"Kuvempu Ward",24283,0.4677,51924,96.3,3.62
+"West-058","West",58,"Dayanand Nagara",21165,0.2713,78008,91.89,6.4
+"West-059","West",59,"Bandi Reddy Circle Ward",21286,0.2588,82244,97.4,1.81
+"West-060","West",60,"Prakash Nagara",19859,0.3969,50034,80.53,19.39
+"West-061","West",61,"Da.Ra. Bendre Ward",20756,0.5272,39373,88.34,11.33
+"West-062","West",62,"Rama Mandira",22322,0.6616,33739,93.45,6.49
+"West-063","West",63,"Rajajinagara",19632,0.8793,22327,83.39,16.29
+"West-064","West",64,"Shivanagara",20472,0.2936,69736,92.75,7.18
+"West-065","West",65,"Manjunath Nagara",20584,0.2847,72292,97.6,2.4
+"West-066","West",66,"Sane Guruvana Halli",20561,0.3527,58304,89.08,8
+"West-067","West",67,"Basaveshwara Nagara",20769,0.869,23899,89.69,9.87
+"West-068","West",68,"Kamakshipalya",25024,0.6686,37429,88.24,11.1
+"West-069","West",69,"Agrahara Dasarahalli",24742,0.5238,47235,93.28,5.21
+"West-070","West",70,"Dr Rajkumar Ward",24106,0.9836,24507,90.06,8.25
+"West-071","West",71,"Thimmenahalli",23837,0.6928,34409,91.97,6.11
+"West-072","West",72,"Kaveripura",22300,1.015,21971,74.24,6.98
+"West-073","West",73,"Dr. Vishnuvardhan Ward",21949,0.8946,24536,89.09,10.85
+"West-074","West",74,"Pattegar Palya",20465,0.4231,48366,94.68,4.85
+"West-075","West",75,"Marenahalli West",23915,0.4862,49190,98.58,1.35
+"West-076","West",76,"Moodalapalya",19590,0.4017,48772,95.76,2.52
+"West-077","West",77,"Maruthi Mandira Ward",21251,0.5515,38533,95.81,3.62
+"West-078","West",78,"Anubhava Nagara",23375,0.6187,37778,93.81,5.85
+"West-079","West",79,"Nagarbhavi",28194,2.1816,12923,59.57,32.73
+"West-080","West",80,"Chandra Layout",26205,0.6738,38890,95.07,4.05
+"West-081","West",81,"Nayanda Halli",25982,0.8779,29595,89.75,7.32
+"West-082","West",82,"Attigupe",24614,0.8506,28939,91.96,7.96
+"West-083","West",83,"Hampi Nagar",23420,0.8997,26031,83.32,16.31
+"West-084","West",84,"Hosahalli",27966,0.6284,44502,87.97,11.94
+"West-085","West",85,"Adi Chunchanagiri Ward",26463,0.7058,37496,93.12,6.58
+"West-086","West",86,"Vidyaranyanagara",28411,0.3054,93015,98.91,0.44
+"West-087","West",87,"K.P Agrahara",23555,0.337,69896,95.46,3.53
+"West-088","West",88,"Sangolli Rayanna Ward",26299,0.1966,133745,98.22,1.63
+"West-089","West",89,"Bapuji Nagara",20625,0.3486,59171,98.11,1.08
+"West-090","West",90,"Krishnadevaraya ward",28148,0.4752,59237,93.86,5.97
+"West-091","West",91,"Gali Anjaneya Temple Ward",22841,0.7749,29475,90.07,8.22
+"West-092","West",92,"Muneshwara Block",19922,0.6348,31383,95.62,4.08
+"West-093","West",93,"Avalahalli",24326,0.4524,53765,98.24,1.07
+"West-094","West",94,"Deepanjali Nagara",27561,1.7732,15543,76.13,11.96
+"West-095","West",95,"Swamy Vivekananda Ward",28152,1.5216,18501,90.76,9.22
+"West-096","West",96,"Kathriguppe",27696,1.0083,27467,93.25,6.72
+"West-097","West",97,"Srinivasa Nagara",25716,0.428,60078,97.35,1.11
+"West-098","West",98,"Ashoka Nagara",28420,0.7261,39141,94.64,5.23
+"West-099","West",99,"T.R Shamanna Nagar",22292,0.3504,63626,95.05,4.87
+"West-100","West",100,"Srinagar",19229,0.2926,65721,94.91,4.89
+"West-101","West",101,"Kempambudhi Ward",19310,0.603,32025,50.6,37.9
+"West-102","West",102,"Hanumanthanagar",24583,0.6832,35985,96.43,2.56
+"West-103","West",103,"N.R Colony",27603,1.0566,26125,85.07,13.99
+"West-104","West",104,"Thyagarajnagar",21082,0.4244,49675,92.15,5.29
+"West-105","West",105,"Yediyuru",23023,1.0396,22146,80.41,16.11
+"West-106","West",106,"Devagiri Temple Ward",19352,0.8469,22850,91.16,7.66
+"West-107","West",107,"Dharmagiri Ward",19154,0.6352,30152,87.37,12.02
+"West-108","West",108,"Ganesh Mandira Ward",24265,1.4329,16934,86.63,12.99
+"West-109","West",109,"Kamakya Layout",28151,0.9464,29744,90.76,9
+"West-110","West",110,"Chikkalasandra",20242,0.386,52447,97.11,2.66
+"West-111","West",111,"Ittamadu",19028,0.4587,41487,97.65,1.96
+"West-112","West",112,"Hosakerehalli",23619,0.6473,36489,95.62,3.41

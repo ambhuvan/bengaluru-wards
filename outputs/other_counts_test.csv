@@ -1,0 +1,9 @@
+"count","method","median_ape","mean_ape","built_up_gain_low95","built_up_gain_high95"
+"SC","area",35.342,53.051,-0.283,5.869
+"SC","built_up",32.646,49.065,NA,NA
+"SC","same_average_everywhere",46.604,90.838,3.251,24.474
+"SC","corporation_average",41.621,82.848,3.735,16.169
+"ST","area",29.213,43.371,-0.595,5.058
+"ST","built_up",26.646,39.146,NA,NA
+"ST","same_average_everywhere",35.699,55.75,1.571,15.16
+"ST","corporation_average",31.931,51.278,-3.221,12.39
